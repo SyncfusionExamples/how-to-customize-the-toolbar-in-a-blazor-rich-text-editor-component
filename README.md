@@ -50,9 +50,6 @@ dotnet run
 
 Open the URL displayed in the terminal after the application starts.
 
-## Further help
-To get more help, check out the [ASP.NET Core Blazor documentation](https://docs.microsoft.com/en-us/aspnet/core/blazor).
-
 ## Features and benefits
 
 ### WYSIWYG HTML editor
