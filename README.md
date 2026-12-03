@@ -2,12 +2,24 @@
 
 The [Blazor Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/blazor-rich-text-editor) is a feature-rich WYSIWYG HTML editor and WYSIWYG Markdown editor.
 
-This quick-start project helps to customize the toolbar in the Blazor Rich Text Editor of Syncfusion in a Blazor WebAssembly app. This example explains how to add new built-in toolbar items, explains toolbar types, enable, and disable toolbar floating. Also, explains how to customize the quick toolbar for Links and Images in the RTE.
+This quick-start project helps to customize the toolbar in the Blazor Rich Text Editor of Syncfusion in a Blazor WebAssembly App. This example explains how to add new built-in toolbar items, explains toolbar types, enable, and disable toolbar floating. Also, explains how to customize the quick toolbar for Links and Images in the RTE.
+
+## Features
+
+- **Custom toolbar configuration** - Demonstrates how to customize the Rich Text Editor toolbar with tailored command collections.
+- **Toolbar item management** - Shows how to add, remove, reorder, and organize toolbar items based on application requirements.
+- **Custom editing experience** - Creates a streamlined editing interface by exposing only the tools relevant to end users.
+- **Built-in formatting commands** - Supports commonly used editing actions such as bold, italic, underline, lists, alignment, and more.
+- **Enhanced user productivity** - Improves content authoring efficiency through a customized and intuitive toolbar layout.
+- **Flexible toolbar design** - Allows toolbar configurations to be adapted for different content creation scenarios and user roles.
+- **Responsive toolbar behavior** - Ensures toolbar items are displayed appropriately across desktop, tablet, and mobile devices.
+- **Rich content authoring** - Provides a personalized editing environment for creating and formatting rich text content.
+- **Syncfusion Rich Text Editor integration** - Showcases toolbar customization capabilities available in the Syncfusion Blazor Rich Text Editor component.
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
@@ -20,13 +32,19 @@ This quick-start project helps to customize the toolbar in the Blazor Rich Text 
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `CustomizingToolbar.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd how-to-customize-the-toolbar-in-a-blazor-rich-text-editor-component
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
