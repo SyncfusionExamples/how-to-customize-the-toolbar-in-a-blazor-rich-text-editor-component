@@ -1,22 +1,54 @@
 # How to Customize the Toolbar in a Blazor Rich Text Editor Component
 
-The [Blazor Rich Text Editor](https://www.syncfusion.com/blazor-components/blazor-wysiwyg-rich-text-editor?utm_source=github&utm_medium=listing&utm_campaign=blazor-rich-text-editor-github-samples) is a feature-rich WYSIWYG HTML editor and WYSIWYG Markdown editor. 
+The [Blazor Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/blazor-rich-text-editor) is a feature-rich WYSIWYG HTML editor and WYSIWYG Markdown editor.
 
-This quick-start project helps to customize the toolbar in the Blazor Rich Text Editor of Syncfusion in a Blazor WebAssembly app. This example explains how to add new built-in toolbar items, explains toolbar types, enable, and disable toolbar floating. Also, explains how to customize the quick toolbar for Links and Images in the RTE.
+This quick-start project helps to customize the toolbar in the Blazor Rich Text Editor of Syncfusion in a Blazor WebAssembly App. This example explains how to add new built-in toolbar items, explains toolbar types, enable, and disable toolbar floating. Also, explains how to customize the quick toolbar for Links and Images in the RTE.
+
+## Features
+
+- **Custom toolbar configuration** - Demonstrates how to customize the Rich Text Editor toolbar with tailored command collections.
+- **Toolbar item management** - Shows how to add, remove, reorder, and organize toolbar items based on application requirements.
+- **Custom editing experience** - Creates a streamlined editing interface by exposing only the tools relevant to end users.
+- **Built-in formatting commands** - Supports commonly used editing actions such as bold, italic, underline, lists, alignment, and more.
+- **Enhanced user productivity** - Improves content authoring efficiency through a customized and intuitive toolbar layout.
+- **Flexible toolbar design** - Allows toolbar configurations to be adapted for different content creation scenarios and user roles.
+- **Responsive toolbar behavior** - Ensures toolbar items are displayed appropriately across desktop, tablet, and mobile devices.
+- **Rich content authoring** - Provides a personalized editing environment for creating and formatting rich text content.
+- **Syncfusion Rich Text Editor integration** - Showcases toolbar customization capabilities available in the Syncfusion Blazor Rich Text Editor component.
 
 ## Prerequisites
 
-* Visual Studio 2022
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
+**Visual Studio 2026**:
+
 * Checkout this project to a location in your disk.
-* Open the solution file using the Visual Studio 2022.
-* Restore the NuGet packages by rebuilding the solution.
+* Open the project (`CustomizingToolbar.csproj`) file.
+* Restore the NuGet packages.
 * Run the project.
 
-## Further help
-To get more help, check out the [ASP.NET Core Blazor documentation](https://docs.microsoft.com/en-us/aspnet/core/blazor).
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `CustomizingToolbar.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## Features and benefits
 
@@ -70,8 +102,8 @@ Customize all static texts used in the Blazor Rich Text Editor component using t
 [Learn More about Blazor Rich Text Editor](https://www.syncfusion.com/blazor-components/blazor-wysiwyg-rich-text-editor?utm_source=github&utm_medium=listing&utm_campaign=blazor-rich-text-editor-github-samples) <br/><br/>
 [Download Free Trial](https://www.syncfusion.com/downloads?utm_source=github&utm_medium=listing&utm_campaign=blazor-rich-text-editor-github-samples) <br/><br/>
 [Pricing](https://www.syncfusion.com/sales/products/blazor?utm_source=github&utm_medium=listing&utm_campaign=blazor-rich-text-editor-github-samples) <br/><br/>
-[Documentation](https://blazor.syncfusion.com/documentation/rich-text-editor/getting-started/?utm_source=github&utm_medium=listing&utm_campaign=blazor-rich-text-editor-github-samples) <br/><br/>
-[Online Examples](https://blazor.syncfusion.com/demos/rich-text-editor/overview?theme=bootstrap4?utm_source=github&utm_medium=listing&utm_campaign=blazor-rich-text-editor-github-samples) <br/><br/>
+[Documentation](https://help.syncfusion.com/rich-text-editor-sdk/blazor/rich-text-editor/getting-started-webapp/?utm_source=github&utm_medium=listing&utm_campaign=blazor-rich-text-editor-github-samples) <br/><br/>
+[Online Examples](https://blazor.syncfusion.com/demos/rich-text-editor/overview?theme=fluent2?utm_source=github&utm_medium=listing&utm_campaign=blazor-rich-text-editor-github-samples) <br/><br/>
 [Watch a How-to Video](https://www.syncfusion.com/tutorial-videos/blazor/rich-text-editor?title=create-a-rich-text-editor-in-a-blazor-server-application) <br/><br/>
 [Community Forums](https://www.syncfusion.com/forums/blazor-components/rich-text-editor?utm_source=github&utm_medium=listing&utm_campaign=blazor-rich-text-editor-github-samples) <br/><br/>
 [Suggest a feature](https://www.syncfusion.com/feedback/blazor-components?utm_source=github&utm_medium=listing&utm_campaign=blazor-rich-text-editor-github-samples)
